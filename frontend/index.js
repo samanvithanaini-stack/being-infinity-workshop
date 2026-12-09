@@ -40,8 +40,5 @@ function randomUser(){
         userName.innerText = data.results[0].name.first + " " + data.results[0].name.last;
         const userGender = document.getElementById("user-gender");
         userGender.innerText = data.results[0].gender;
-
-      
-
      })
 }

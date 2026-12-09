@@ -23,3 +23,18 @@
     background-color:aquamarine;
     cursor: pointer;
 }
+
+#navbar{
+    border-style: solid;
+    padding: 20px;
+    text-align: center;
+    background-color: blanchedalmond;
+    margin-bottom: 50px;
+   
+}
+#navbar a{
+    text-decoration: none;
+    margin-right: 10px;
+    color:black;
+    font-size: large;
+}
